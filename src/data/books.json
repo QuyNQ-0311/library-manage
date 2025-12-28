@@ -1,0 +1,108 @@
+[
+  {
+    "id": "1",
+    "title": "Sách Giáo Khoa Toán 10",
+    "author": "Bộ Giáo Dục",
+    "isBorrowed": false,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Đắc Nhân Tâm",
+    "author": "Dale Carnegie",
+    "isBorrowed": true,
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Nhà Giả Kim",
+    "author": "Paulo Coelho",
+    "isBorrowed": false,
+    "createdAt": "2024-01-03T00:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "title": "Tôi Tài Giỏi, Bạn Cũng Thế",
+    "author": "Adam Khoo",
+    "isBorrowed": false,
+    "createdAt": "2024-01-04T00:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "title": "Sapiens: Lược Sử Loài Người",
+    "author": "Yuval Noah Harari",
+    "isBorrowed": true,
+    "createdAt": "2024-01-05T00:00:00.000Z"
+  },
+  {
+    "id": "6",
+    "title": "Dám Bị Ghét",
+    "author": "Kishimi Ichiro",
+    "isBorrowed": false,
+    "createdAt": "2024-01-06T00:00:00.000Z"
+  },
+  {
+    "id": "7",
+    "title": "Tư Duy Nhanh và Chậm",
+    "author": "Daniel Kahneman",
+    "isBorrowed": false,
+    "createdAt": "2024-01-07T00:00:00.000Z"
+  },
+  {
+    "id": "8",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "isBorrowed": true,
+    "createdAt": "2024-01-08T00:00:00.000Z"
+  },
+  {
+    "id": "9",
+    "title": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey",
+    "isBorrowed": false,
+    "createdAt": "2024-01-09T00:00:00.000Z"
+  },
+  {
+    "id": "10",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "isBorrowed": false,
+    "createdAt": "2024-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "11",
+    "title": "Design Patterns",
+    "author": "Gang of Four",
+    "isBorrowed": true,
+    "createdAt": "2024-01-11T00:00:00.000Z"
+  },
+  {
+    "id": "12",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "isBorrowed": false,
+    "createdAt": "2024-01-12T00:00:00.000Z"
+  },
+  {
+    "id": "13",
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "isBorrowed": false,
+    "createdAt": "2024-01-13T00:00:00.000Z"
+  },
+  {
+    "id": "14",
+    "title": "You Don't Know JS",
+    "author": "Kyle Simpson",
+    "isBorrowed": true,
+    "createdAt": "2024-01-14T00:00:00.000Z"
+  },
+  {
+    "id": "15",
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "isBorrowed": false,
+    "createdAt": "2024-01-15T00:00:00.000Z"
+  }
+]
+

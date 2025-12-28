@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1",
+    "name": "Admin",
+    "email": "admin@example.com",
+    "password": "admin123",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Admin",
+    "role": "admin",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Nguyễn Văn A",
+    "email": "user@example.com",
+    "password": "user123",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=NguyenVanA",
+    "role": "user",
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  }
+]
+
