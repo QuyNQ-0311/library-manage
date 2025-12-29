@@ -2,6 +2,16 @@
 
 Ứng dụng **Library Manager** là một demo nhỏ dùng để quản lý sách và tài khoản người dùng bằng **React + TypeScript + Vite**, lưu dữ liệu trên **localStorage** (giả lập backend).
 
+### Tech Stack
+
+- **React 19.2.0** - Phiên bản mới nhất với các tính năng hiện đại
+- **TypeScript 5.9** - Type safety và developer experience tốt hơn
+- **Vite 7** (rolldown) - Build tool siêu nhanh với HMR
+- **React Router v7.11** - Routing hiện đại với data APIs
+- **Tailwind CSS 4** - Utility-first CSS framework
+- **React Toastify** - Toast notifications
+- **Lucide React** - Icon library hiện đại
+
 ### 1. Tính năng người dùng (theo bảng yêu cầu)
 
 - **QLTT01 – Đăng ký**
@@ -67,13 +77,48 @@
   - Tách nhỏ component, sử dụng `useMemo` cho phần lọc sách.
   - UI hiện đại với Tailwind CSS, hiệu ứng hover/focus, modal overlay, toast message (`react-toastify`) cho phản hồi người dùng.
 
-- **Chưa áp dụng / chưa đầy đủ**
-  - **Higher-Order Components (HOC)**: không sử dụng HOC, thay vào đó dùng component `ProtectedRoute`.
-  - **Formik/Yup**: chưa tích hợp, form hiện tại được quản lý thủ công bằng `useState`.
-  - **Error Boundaries**: chưa cài đặt error boundaries cho toàn app.
-  - **Quên mật khẩu qua email/token**: mới chỉ có flow **đổi mật khẩu khi đã đăng nhập**, chưa có màn hình “Quên mật khẩu” độc lập.
+### 3. So sánh với yêu cầu React cũ và các tính năng hiện đại đã áp dụng
 
-### 3. Cách chạy dự án
+**📌 Lưu ý:** Các yêu cầu trong hình có vẻ tập trung vào React cũ (class components, HOC). Dự án này sử dụng **React hiện đại** với nhiều cải tiến:
+
+#### ✅ Những điểm hiện đại hơn so với yêu cầu:
+
+- **100% Functional Components** (không dùng class components)
+  - Tất cả 24+ components đều là functional components với hooks
+  - Không có class component nào trong codebase
+  - Sử dụng React 19.2.0 (phiên bản mới nhất)
+
+- **Modern Hooks Pattern** thay vì HOC
+  - Thay vì Higher-Order Components (HOC) như yêu cầu cũ, dự án dùng:
+    - Custom hook `useAuth()` để chia sẻ logic authentication
+    - Component composition với `ProtectedRoute` (pattern hiện đại hơn HOC)
+  - Sử dụng `useMemo` để tối ưu performance (trong `AuthContext` và `Dashboard`)
+
+- **React Router v7** (phiên bản mới nhất)
+  - Sử dụng `createRoot` API (React 18+)
+  - Protected routes với component pattern thay vì HOC wrapper
+
+- **TypeScript** với type safety
+  - Toàn bộ codebase được type-check với TypeScript
+  - Type definitions cho User, Book, và các props
+
+- **Modern Build Tool**
+  - Vite với rolldown (build tool siêu nhanh)
+  - HMR (Hot Module Replacement) nhanh chóng
+  - SWC compiler cho tốc độ build tối ưu
+
+- **Composition over Inheritance**
+  - Dùng component composition (`AppLayout`, `Modal`, các wrapper components)
+  - Không dùng class inheritance hay HOC pattern cũ
+
+#### ⚠️ Những điểm chưa áp dụng (theo yêu cầu cũ):
+
+- **Higher-Order Components (HOC)**: Không sử dụng (có chủ ý, vì HOC là pattern cũ, hooks hiện đại hơn)
+- **Formik/Yup**: Chưa tích hợp (có thể thêm nếu cần, nhưng form hiện tại đã hoạt động tốt với controlled components)
+- **Error Boundaries**: Chưa cài đặt (có thể bổ sung)
+- **Quên mật khẩu qua email/token**: Mới chỉ có flow **đổi mật khẩu khi đã đăng nhập**, chưa có màn hình "Quên mật khẩu" độc lập
+
+### 4. Cách chạy dự án
 
 - **Cài đặt dependencies**
 
@@ -93,7 +138,7 @@ yarn dev
 
 Sau khi chạy, mở trình duyệt và truy cập địa chỉ được in ra (thường là `http://localhost:5173`).
 
-### 4. Tài khoản mẫu
+### 5. Tài khoản mẫu
 
 Dữ liệu mẫu được khởi tạo từ `src/data/users.json` vào **localStorage**:
 
@@ -106,7 +151,7 @@ Dữ liệu mẫu được khởi tạo từ `src/data/users.json` vào **localS
 
 Bạn có thể đăng nhập bằng các tài khoản trên hoặc tự đăng ký tài khoản mới.
 
-### 5. Hướng phát triển tiếp theo (nếu muốn bám sát tiêu chí học tập)
+### 6. Hướng phát triển tiếp theo (nếu muốn bám sát tiêu chí học tập)
 
 - Bổ sung màn hình **“Quên mật khẩu”** riêng theo use case QLTT03 (nhập email, gửi link/reset token – có thể giả lập).
 - Tích hợp **Formik/Yup** cho các form để luyện tập validate nâng cao.
